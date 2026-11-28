@@ -51,7 +51,7 @@ const workExperience: TimelineItem[] = [
     id: "thinkitive",
     title: "Thinkitive Technologies Private Limited",
     subtitle: "Software Engineer Intern",
-    period: "September 2026 – Present",
+    period: "August 2026 – October 2026",
 
     type: "INTERNSHIP",
     logo: "A",
